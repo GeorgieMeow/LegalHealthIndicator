@@ -8,7 +8,7 @@ import java.io.IOException;
 import java.util.Objects;
 
 public class LegalHealthIndicatorClient implements ClientModInitializer {
-	public static ConfigManager configManager;
+	public ConfigManager configManager;
 	@Override
 	public void onInitializeClient() {
 		configManager = new ConfigManager();
@@ -21,10 +21,10 @@ public class LegalHealthIndicatorClient implements ClientModInitializer {
 		for(int x = 0; x <= image.getWidth() - 1; x++){
 			for(int y = 0; y <= image.getHeight() - 1; y++){
 					if (image.getPixel(x, y) == 0xFFFF1313) {
-						image.setPixel(x, y, configManager.primaryHealthColor.getRGB());
+						image.setPixel(x, y, ConfigManager.HANDLER.instance().primaryHealthColor.getRGB());
 					}
 					if (image.getPixel(x, y) == 0xFFBB1313) {
-					image.setPixel(x, y, configManager.secondaryHealthColor.getRGB());
+					image.setPixel(x, y, ConfigManager.HANDLER.instance().secondaryHealthColor.getRGB());
 					}
 				}
 			}
@@ -35,10 +35,10 @@ public class LegalHealthIndicatorClient implements ClientModInitializer {
 		for(int x = 0; x <= image.getWidth() - 1; x++){
 			for(int y = 0; y <= image.getHeight() - 1; y++){
 				if (image.getPixel(x, y) == 0xFFFF1313) {
-					image.setPixel(x, y, configManager.primaryHealthColor.getRGB());
+					image.setPixel(x, y, ConfigManager.HANDLER.instance().primaryHealthColor.getRGB());
 				}
 				if (image.getPixel(x, y) == 0xFFBB1313) {
-					image.setPixel(x, y, configManager.secondaryHealthColor.getRGB());
+					image.setPixel(x, y, ConfigManager.HANDLER.instance().secondaryHealthColor.getRGB());
 				}
 			}
 

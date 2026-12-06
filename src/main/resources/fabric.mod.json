@@ -2,13 +2,12 @@
 	"schemaVersion": 1,
 	"id": "legalhealthindicator",
 	"version": "${version}",
-	"name": "LegalHealthIndicator",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Legal Health Indicator",
+	"description": "A health indicator mod that is not considured cheating by most people",
 	"authors": [
 		"GeorgieMeow"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "All-Rights-Reserved",

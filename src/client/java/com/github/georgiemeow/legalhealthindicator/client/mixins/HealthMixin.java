@@ -16,8 +16,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import java.io.IOException;
 
-import static com.github.georgiemeow.legalhealthindicator.client.LegalHealthIndicatorClient.configManager;
-
 
 @Mixin(Gui.class)
 public abstract class HealthMixin {

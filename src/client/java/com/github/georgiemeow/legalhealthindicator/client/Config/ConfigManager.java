@@ -1,7 +1,6 @@
 package com.github.georgiemeow.legalhealthindicator.client.Config;
 
 import com.github.georgiemeow.legalhealthindicator.client.LegalHealthIndicatorClient;
-import com.sun.jna.platform.win32.COM.COMBindingBaseObject;
 import dev.isxander.yacl3.api.ConfigCategory;
 import dev.isxander.yacl3.api.Option;
 import dev.isxander.yacl3.api.OptionDescription;
@@ -17,7 +16,6 @@ import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.network.chat.Component;
-import net.minecraft.network.chat.FormattedText;
 import net.minecraft.resources.Identifier;
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;
@@ -56,7 +54,6 @@ public class ConfigManager implements ModMenuApi {
                     HANDLER.save();
                     registerFullHeartTexture();
                     registerHalfHeartTexture();
-
                 })
                 .category(ConfigCategory.createBuilder()
                         .name(Component.literal("Health Options"))
@@ -132,7 +129,7 @@ public class ConfigManager implements ModMenuApi {
                         .register(fullHeartTexture, texture);
 
             } catch (IOException e) {
-                e.printStackTrace();
+
             }
         });
     }
@@ -150,7 +147,7 @@ public class ConfigManager implements ModMenuApi {
                         .register(halfHeartTexture, texture);
 
             } catch (IOException e) {
-                e.printStackTrace();
+
             }
         });
     }
