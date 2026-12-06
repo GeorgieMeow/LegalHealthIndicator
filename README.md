@@ -9,9 +9,10 @@
   </a>&nbsp;&nbsp;
  </div>
 
- ### A health indicator mod that is not considered cheating by most people (I think as crosshair mods that change color when you are looking at a player are not considered cheating)
+**A health indicator mod that is not considered cheating by most people (I think as crosshair mods that change color when you are looking at a player are not considered cheating)**
 
-## Disclaimer: I DO NOT guarantee that you won't get banned using this mod, use it at your own risk!
+# Disclaimer
+I **DO NOT** guarantee that you won't get banned using this mod, use it at your own risk!
 
 ### What Makes it Different
 
@@ -27,7 +28,7 @@ This mod tells you if you are at low health a different way, instead of notifyin
 
 ## Setup
 
-1. download the Latest release from either [Modrinth](https://github.com/georgiemeow/legal-health-indicator/releases/latest) or here.
+1. download the Latest release from either [Modrinth](https://modrinth.com/georgiemeow/legal-health-indicator/releases/latest) or here.
 2. Download [ModMenu](https://modrinth.com/mod/modmenu), [FabricAPI](https://modrinth.com/mod/fabric-api) and [YACL](https://modrinth.com/mod/yacl) as those are required.
 3. Drag all 3 of them to your mods' folder.
 4. Configure.
