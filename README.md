@@ -1,12 +1,32 @@
 # Legal Health Indicator
 
-### A health indicator mod that is not considured cheating by most people (I think as crosshair mods that change color when you are looking at a player are not considered cheating.)
+<div>
+  <a href="https://modrinth.com/mod/legalhealthindicator">
+   <img alt="Modrinth" src="https://img.shields.io/modrinth/v/9BYZtI5y?style=flat&label=version&logo=modrinth">
+  </a>&nbsp;&nbsp;
+  <a href="https://modrinth.com/plugin/grimac#download">
+   <img alt="Downloads" src="https://img.shields.io/modrinth/dt/9BYZtI5y?style=flat&logo=modrinth&label=downloads&link=https%3A%2F%2Fmodrinth.com%2Fplugin%2Fgrimac%23download">
+  </a>&nbsp;&nbsp;
+ </div>
+
+ A health indicator mod that is not considered cheating by most people (I think as crosshair mods that change color when you are looking at a player are not considered cheating.)
+
+### What Makes it Different
+
+This mod tells you if you are at low health a different way, instead of notifying you, putting a popup on the screen and playing a sound, this mod simply changes the color of your hearts when your health reaches a certain amount.
+
+### Features
+
+* Independent primary and secondary color changing (the heart sprite has 2 colors, the main color, and the shadow underneath)
+* set whatever health threshold you want!
+* toggle between changing color before or after the threshold.
+* Toggle whether you only change the color when you are in hardcore mode.
 
 ## Setup
 
 1. download the Latest release from either [Modrinth](https://github.com/georgiemeow/legal-health-indicator/releases/latest) or here.
 2. Download ModMenu and YACL as those are required.
-3. Drag all 3 of them to your mods folder.
+3. Drag all 3 of them to your mods' folder.
 4. Configure.
 5. Play!
 
