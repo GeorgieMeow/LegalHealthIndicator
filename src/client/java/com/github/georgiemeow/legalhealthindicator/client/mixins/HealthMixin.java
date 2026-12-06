@@ -25,7 +25,7 @@ public abstract class HealthMixin {
 
 	@Inject(method = "renderHeart", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/Gui$HeartType;getSprite(ZZZ)Lnet/minecraft/resources/Identifier;"), cancellable = true)
 	private void replaceHeart(GuiGraphics guiGraphics, @Coerce Object heartType, int x, int y, boolean hardcore, boolean blinking, boolean half, CallbackInfo info) {
-		if (!heartType.toString().equals("NORMAL")) return;
+		if (!heartType.toString().equals("NORMAL") && !ConfigManager.HANDLER.instance().overridesEffects) return;
 
 		if(!hardcore && ConfigManager.HANDLER.instance().onlyHardcore) return;
 

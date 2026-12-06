@@ -19,8 +19,9 @@ This mod tells you if you are at low health a different way, instead of notifyin
 
 * Independent primary and secondary color changing (the heart sprite has 2 colors, the main color, and the shadow underneath)
 * set whatever health threshold you want!
-* toggle between changing color before or after the threshold.
+* choose changing the color before or after the threshold.
 * Toggle whether you only change the color when you are in hardcore mode.
+* Choose whether to override sprite changes from effects
 
 ## Setup
 

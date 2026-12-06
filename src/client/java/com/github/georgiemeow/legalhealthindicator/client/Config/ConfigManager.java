@@ -43,6 +43,8 @@ public class ConfigManager implements ModMenuApi {
     public Color primaryHealthColor = Color.ORANGE;
     @SerialEntry
     public Color secondaryHealthColor = Color.ORANGE.darker();
+    @SerialEntry
+    public boolean overridesEffects = false;
 
 
 
@@ -71,14 +73,20 @@ public class ConfigManager implements ModMenuApi {
                                         .build())
                                 .option(Option.<Boolean>createBuilder()
                                         .name(Component.literal("Change Color Only Above Threshold"))
-                                        .description(OptionDescription.of(Component.literal("Change health color when your health is above the threshold?")))
+                                        .description(OptionDescription.of(Component.literal("Change health color when your health is above the threshold")))
                                         .binding(false, () -> HANDLER.instance().isFlipped, newVal -> HANDLER.instance().isFlipped = newVal)
                                         .controller(BooleanControllerBuilder::create)
                                         .build())
                                 .option(Option.<Boolean>createBuilder()
                                         .name(Component.literal("Change Only In Hardcore Mode"))
-                                        .description(OptionDescription.of(Component.literal("Change health color only when you are in hardcore mode?")))
+                                        .description(OptionDescription.of(Component.literal("Change health color only when you are in hardcore mode")))
                                         .binding(false, () -> HANDLER.instance().onlyHardcore, newVal -> HANDLER.instance().onlyHardcore = newVal)
+                                        .controller(BooleanControllerBuilder::create)
+                                        .build())
+                                .option(Option.<Boolean>createBuilder()
+                                        .name(Component.literal("Override effects"))
+                                        .description(OptionDescription.of(Component.literal("Override sprite changes from effects")))
+                                        .binding(false, () -> HANDLER.instance().overridesEffects, newVal -> HANDLER.instance().overridesEffects = newVal)
                                         .controller(BooleanControllerBuilder::create)
                                         .build())
                                 .build())
