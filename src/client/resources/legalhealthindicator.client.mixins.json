@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.github.georgiemeow.legalhealthindicator.client.mixins",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"HealthMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
