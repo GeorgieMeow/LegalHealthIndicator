@@ -10,15 +10,12 @@
 	"contact": {
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "All-Rights-Reserved",
+	"license": "MIT",
 	"icon": "assets/legalhealthindicator/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"modmenu": [
 			"com.github.georgiemeow.legalhealthindicator.client.Config.ConfigManager"
-		],
-		"main": [
-			"com.github.georgiemeow.legalhealthindicator.LegalHealthIndicator"
 		],
 		"client": [
 			"com.github.georgiemeow.legalhealthindicator.client.LegalHealthIndicatorClient"
