@@ -1,9 +1,15 @@
-# LegalHealthIndicator
+# Legal Health Indicator
+
+### A health indicator mod that is not considured cheating by most people (I think as crosshair mods that change color when you are looking at a player are not considered cheating.)
 
 ## Setup
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+1. download the Latest release from either [Modrinth](https://github.com/georgiemeow/legal-health-indicator/releases/latest) or here.
+2. Download ModMenu and YACL as those are required.
+3. Drag all 3 of them to your mods folder.
+4. Configure.
+5. Play!
 
 ## License
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+idk yet
