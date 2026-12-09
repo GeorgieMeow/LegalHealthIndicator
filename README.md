@@ -1,7 +1,7 @@
 # Legal Health Indicator
 
 <div>
-  <a href="https://modrinth.com/mod/legalhealthindicator">
+  <a href="https://modrinth.com/mod/legalhealthindicator/versions">
    <img alt="Modrinth" src="https://img.shields.io/modrinth/v/9BYZtI5y?style=flat&label=version&logo=modrinth">
   </a>&nbsp;&nbsp;
   <a href="https://modrinth.com/plugin/legalhealthindicator#download">
@@ -21,7 +21,7 @@ This mod tells you if you are at low health a different way, instead of notifyin
 
 ## Features
 
-* Independent primary and secondary color changing (the heart sprite has 2 colors, the main color, and the shadow underneath)
+* Resourcepack independant color settings!
 * set whatever health threshold you want!
 * choose changing the color before or after the threshold.
 * Toggle whether it only changes the color in hardcore mode.
