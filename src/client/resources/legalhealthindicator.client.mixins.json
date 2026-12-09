@@ -3,7 +3,8 @@
 	"package": "com.github.georgiemeow.legalhealthindicator.client.mixins",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"HealthMixin"
+		"HealthMixin",
+		"SpriteMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
